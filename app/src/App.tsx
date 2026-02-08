@@ -134,4 +134,9 @@ function App() {
   );
 }
 
+// Example React fetch
+fetch("https://edumate-backend-production.up.railway.app")
+  .then(res => res.json())
+  .then(data => console.log(data));
+
 export default App;
